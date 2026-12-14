@@ -1,0 +1,11 @@
+# CS-007 — Distributed Systems
+
+Status: Not started. Curriculum v1.0. Estimated 6–8 weeks (not a deadline).
+
+Prerequisites: CS-002, CS-004, CS-005, CS-006.
+
+Tools: Go, SQL, Docker.
+
+[Master curriculum](../curriculum/master-curriculum.md) · [Instructional standards](../curriculum/instructional-standards.md) · [Syllabus](syllabus.md) · [Progress](progress.md)
+
+Start with an instructor-led diagnostic and prerequisite review, then approve module-specific learning objectives and assessment gates. Do not assume competence from prior experience.

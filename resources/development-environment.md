@@ -1,0 +1,3 @@
+# Development environment
+
+Baseline target: Linux or Linux-compatible environment (WSL2 on Windows, native Linux, or suitable VM on macOS). Confirm actual machine and available tools in CS-000 before installing. Recommended: Git, Python 3, C/C++ compiler, debugger, CMake, editor, and isolated Python environment. Add Go, Docker, Wireshark, PostgreSQL and Redis only when needed. Use separate course workspaces, pin tool versions in project documentation, never commit secrets or business data. Verify compiler, interpreter and Git with small independent smoke tests. Use localhost/isolated containers for networking and failure-injection labs.
