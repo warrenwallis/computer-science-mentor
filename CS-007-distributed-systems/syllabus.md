@@ -26,3 +26,8 @@ Network partitions; retry/duplicate tests; worker crash and lease expiry; metric
 P-005 — Distributed job execution: coordinator, durable queue, multiple workers, heartbeats, resource leases, retries, idempotency and recovery tests. Specify delivery guarantees and limitations.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Worker crashes, partitions, duplicate delivery, retries, lease expiration, stale messages, idempotence and recovery; assert scoped guarantees under fault injection.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.

@@ -15,3 +15,6 @@ Suggested starting points; course instructors assign specific chapters and versi
 - [HTTP/1.1 RFC 9112](https://www.rfc-editor.org/rfc/rfc9112)
 - [NumPy documentation](https://numpy.org/doc/)
 - [PyTorch documentation](https://pytorch.org/docs/stable/index.html)
+
+## CS-009 reference topics
+Use the official documentation for the installed versions of Python unittest, pytest, Hypothesis, GoogleTest, CTest, Valgrind, AddressSanitizer, ThreadSanitizer, Go testing and race detector, Playwright, curl, Postman, k6, GitHub Actions, Docker, clang-tidy, Ruff and mypy as applicable. Instructors select tool-specific documentation during labs; versions and environment limitations must be recorded.

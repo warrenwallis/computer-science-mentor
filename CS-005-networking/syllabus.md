@@ -24,3 +24,8 @@ Packet captures; socket clients/servers; malformed requests; concurrency/load te
 P-003 — HTTP server and reverse proxy: TCP, bounded HTTP subset, routing, static files, concurrent connections, proxy and load testing. Local educational deployment; use established libraries for cryptography.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Test supported protocol semantics, malformed requests, concurrent connections, proxy behavior and controlled load; run in local isolated environments.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.

@@ -11,3 +11,5 @@ Reading selections will be assigned by course; verify edition and availability b
 - CS-006: Database System Concepts (Silberschatz, Korth & Sudarshan); CMU Database Systems.
 - CS-007: Designing Data-Intensive Applications; MIT Distributed Systems.
 - CS-008: Artificial Intelligence: A Modern Approach (Russell & Norvig); Deep Learning (Goodfellow, Bengio & Courville).
+
+- CS-009: Software Engineering (Ian Sommerville); Effective Software Testing (Maurício Aniche); Refactoring: Improving the Design of Existing Code (Martin Fowler); Software Engineering at Google (Titus Winters, Tom Manshreck, Hyrum Wright, editors).

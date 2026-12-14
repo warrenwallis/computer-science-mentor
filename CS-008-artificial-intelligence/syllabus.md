@@ -27,3 +27,8 @@ Gradient checks; training/validation splits; comparison with reference framework
 P-006 — Neural network and autograd engine: regression, differentiation, multilayer network, training and held-out classification evaluation against a reference implementation.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Finite-difference gradient checks, reference framework comparison, numerical tolerances, reproducible training and held-out evaluation with leakage prevention.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.

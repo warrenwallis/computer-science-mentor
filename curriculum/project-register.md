@@ -49,3 +49,6 @@ Course: CS-008. Language/tools: Python, NumPy, PyTorch for validation. Status: P
 Core direction: regression, differentiation, multilayer network, training and held-out classification evaluation against a reference implementation.
 
 Evidence: pending. Final acceptance: pending.
+
+## v1.1 quality acceptance overlay
+All six flagship projects retain their original IDs and core scope. Apply the [instructional standards](instructional-standards.md) and [cross-course quality plan](software-quality-plan.md). Assess requirements and traceability, design decisions, automated tests/CI, applicable failure cases, benchmarks, reproducibility, security and independent defense. Test evidence must be reproducible and explicitly scoped. No seventh flagship project is added.

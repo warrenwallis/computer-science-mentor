@@ -26,3 +26,8 @@ Page layouts; index benchmarks; transaction anomalies; failure injection.
 P-004 — Storage engine: persistent key-value store, B-tree index, buffer pool, limited SQL, scoped transactions and write-ahead log with crash recovery tests.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Exercise persistence and transaction guarantees, isolation anomalies, write-ahead logging, interrupted writes and process-crash recovery with synthetic data.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.

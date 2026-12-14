@@ -119,3 +119,19 @@ L0 unassessed; L1 awareness; L2 understanding; L3 independent application; L4 de
 | CS-008 | CNNs | L4 (scope at course start) | L0 | — |
 | CS-008 | Attention and transformers | L4 (scope at course start) | L0 | — |
 | CS-008 | Evaluation | L4 (scope at course start) | L0 | — |
+| CS-009 | Requirements engineering | L4 (scope at course start) | L0 | — |
+| CS-009 | Software development lifecycle | L4 (scope at course start) | L0 | — |
+| CS-009 | Software design principles | L4 (scope at course start) | L0 | — |
+| CS-009 | Design patterns | L4 (scope at course start) | L0 | — |
+| CS-009 | Software architecture | L4 (scope at course start) | L0 | — |
+| CS-009 | Testing theory | L4 (scope at course start) | L0 | — |
+| CS-009 | Automated testing | L4 (scope at course start) | L0 | — |
+| CS-009 | Advanced testing | L4 (scope at course start) | L0 | — |
+| CS-009 | Development methodologies | L4 (scope at course start) | L0 | — |
+| CS-009 | Refactoring | L4 (scope at course start) | L0 | — |
+| CS-009 | Version control | L4 (scope at course start) | L0 | — |
+| CS-009 | Build systems | L4 (scope at course start) | L0 | — |
+| CS-009 | Continuous integration and delivery | L4 (scope at course start) | L0 | — |
+| CS-009 | Secure software engineering | L4 (scope at course start) | L0 | — |
+| CS-009 | Software reliability | L4 (scope at course start) | L0 | — |
+| CS-009 | Engineering documentation | L4 (scope at course start) | L0 | — |

@@ -26,3 +26,8 @@ Implement data structures, compare algorithms and prove correctness.
 P-001 — Route optimization engine: exact and heuristic TSP, shortest paths, multi-technician routing, appointment constraints, reproducible quality/runtime comparisons and route visualization.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Compare exact and heuristic solvers on synthetic fixtures; edge cases, invariant checks, regression tests, complexity and repeatable benchmark measurements.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.

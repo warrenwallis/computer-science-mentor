@@ -13,3 +13,6 @@ Baseline initialized; no coursework credited. Course status: not started, in pro
 | CS-006 | Not started | Unassessed | — |
 | CS-007 | Not started | Unassessed | — |
 | CS-008 | Not started | Unassessed | — |
+| CS-009 | Not started | Unassessed | — |
+
+Curriculum v1.1 adds CS-009; all pre-existing course statuses and evidence remain unchanged. Cross-course evidence may be referenced for CS-009 only after separate assessment.

@@ -1,11 +1,14 @@
 # Computer Science Independent Engineering Education Program
 
-A self-directed, project-based curriculum focused on computer science fundamentals, systems engineering, and intelligent systems. Curriculum baseline: v1.0 (2026-12-14).
+A self-directed, project-based curriculum focused on computer science fundamentals, systems engineering, software quality, and intelligent systems. Curriculum baseline: v1.1 (2026-12-14).
 
 ## Program goals
 Develop independent competence through theory, implementation, experimentation, testing, technical defense, and six reproducible portfolio projects. This is not an accredited degree program.
 
 ## Program documents
+- [Curriculum revision history](curriculum/changelog.md)
+- [Cross-course software quality plan](curriculum/software-quality-plan.md)
+- [CS-009 — Software Engineering & Quality Assurance](CS-009-software-engineering/README.md)
 - [Master curriculum](curriculum/master-curriculum.md)
 - [Instructional standards](curriculum/instructional-standards.md)
 - [Competency matrix](curriculum/competency-matrix.md)

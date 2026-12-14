@@ -25,3 +25,8 @@ Process and thread experiments; scheduling simulation; synchronization and race 
 P-002 — User-space multithreaded scheduler: priority queues, thread pool, dependencies, resource locking, cancellation, recovery and benchmarks. Distinguish simulation from kernel scheduling.
 
 Use common assessment standards and define essential competencies, testable acceptance gates and stretch scope at course initialization. The module sequence is a baseline; detailed lectures and assessments will be created as teaching proceeds.
+
+## Applied software quality (v1.1)
+Thread-safe invariants, stress tests, race detection, deadlock/starvation scenarios, cancellation and bounded failure recovery.
+
+Use [CS-009](../CS-009-software-engineering/syllabus.md) and the [quality plan](../curriculum/software-quality-plan.md). Coordinate gates prospectively with ongoing instruction; no retroactive change to previously accepted work.
